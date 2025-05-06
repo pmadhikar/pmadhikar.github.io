@@ -1,12 +1,15 @@
-baseURL = 'pranav.madhikar.com'
+baseURL = 'https://pranav.madhikar.com'
 languageCode = 'en-us'
 title = "Hello"
 
 [module]
 [[module.imports]]
-path = "github.com/gokarna-theme/gokarna-hugo"
+#path = "github.com/gokarna-theme/gokarna-hugo"
+path = "github.com/adityatelange/hugo-PaperMod"
 
-theme = "gokarna"
+
+#theme = "gokarna"
+theme = "PaperMod"
 
 [markup.goldmark.renderer]
   unsafe = true
