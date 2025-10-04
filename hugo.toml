@@ -1,6 +1,6 @@
 baseURL = 'https://pranav.madhikar.com'
 languageCode = 'en-us'
-title = "Hello"
+title = "Pranav"
 
 [module]
 [[module.imports]]
@@ -13,3 +13,7 @@ theme = "PaperMod"
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
